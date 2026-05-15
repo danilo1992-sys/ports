@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.git/
+*.pyc
+.gitignore
+.python-version
+README.md

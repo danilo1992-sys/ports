@@ -1,4 +1,4 @@
-Service Name,Port Number,Transport Protocol,Description,Assignee,Contact,Registration Date,Modification Date,Reference,Service Code,Unauthorized Use Reported,Assignment Notes
+Service,Port, Protocol,Description,Assignee,Contact,Registration Date,Modification Date,Reference,Service Code,Unauthorized Use Reported,Assignment Notes
 ,0,tcp,Reserved,,,,2024-12-20,[RFC6335],,,
 ,0,udp,Reserved,,,,2024-12-20,[RFC6335],,,
 tcpmux,1,tcp,TCP Port Service Multiplexer,[Mark_Lottor],[Mark_Lottor],,,,,,
